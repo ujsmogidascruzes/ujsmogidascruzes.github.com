@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>UJS Mogi das Cruzes</title>
+<meta name="claude:search" content="Página da União da Juventude Socialista (UJS) de Mogi das Cruzes, no mesmo estilo do site nacional da UJS: cabeçalho vermelho, menu com Sobre a UJS e Filie-se, carrossel Vozes jovens, frentes de atuação e redes. Tem informações sobre a cidade, cursos, agenda e formulário para se filiar. Parecido com ujs.org.br.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--surface:#fff;--ink:#161616;--muted:#555;--red:#d0021b;--hdr:#d0021b;--line:#e2e2e2;--soft:#f4f4f4;--dark:#161616;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);font-size:var(--fs,100%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121212;--surface:#1c1c1c;--ink:#f2f2f2;--muted:#b5b5b5;--red:#ff6b78;--line:#3a3a3a;--soft:#222;--dark:#0a0a0a}}
+:root[data-theme="dark"]{--bg:#121212;--surface:#1c1c1c;--ink:#f2f2f2;--muted:#b5b5b5;--red:#ff6b78;--line:#3a3a3a;--soft:#222;--dark:#0a0a0a}
+:root[data-contrast="1"]{--bg:#000;--surface:#000;--ink:#fff;--muted:#fff;--red:#ffe600;--hdr:#000;--line:#fff;--soft:#000;--dark:#000}
+*,*:before,*:after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1;margin:0;text-transform:uppercase}
+h3{font:700 1.25rem/1.3 "Source Sans 3",sans-serif;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:.75rem 1rem;z-index:80}
+.skip:focus{left:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1rem}
+.tools{background:#000;color:#fff;font-size:.9rem}
+.tools .wrap{display:flex;gap:.5rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.tools button{background:transparent;color:#fff;border:1px solid #fff8;border-radius:6px;min-height:44px;min-width:44px;padding:0 .7rem;font:inherit;cursor:pointer}
+header.top{position:sticky;top:0;z-index:40;background:var(--hdr);color:#fff;transition:box-shadow .2s}
+header.top.sc{box-shadow:0 4px 18px #0005}
+.bar{display:flex;align-items:center;gap:1rem;min-height:68px}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;line-height:1.05}
+.brand i{display:grid;place-items:center;width:46px;height:46px;border:3px solid #fff;border-radius:50%;font-style:normal;font-size:1.3rem}
+.brand b{display:block;font:800 1.9rem/1 "Barlow Condensed",sans-serif;letter-spacing:.03em}
+.brand small{display:block;font-size:.85rem;font-weight:400}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:.1rem;align-items:center}
+nav.main li{position:relative}
+nav.main a,nav.main .dt{display:inline-flex;align-items:center;min-height:68px;padding:0 .7rem;font-weight:700;text-decoration:none;background:none;border:0;color:inherit;font-family:inherit;font-size:1rem;cursor:pointer;transition:box-shadow .15s,background .15s}
+nav.main a:hover,nav.main .dt:hover{background:#0002}
+nav.main a[aria-current]{box-shadow:inset 0 -4px 0 #fff}
+nav.main .sub{display:none;flex-direction:column;align-items:stretch;gap:0;position:absolute;left:0;top:100%;min-width:200px;background:#fff;color:#161616;box-shadow:0 10px 24px #0004;list-style:none;padding:.3rem 0;margin:0}
+nav.main .sub a{color:#161616;width:100%;min-height:48px;white-space:nowrap}
+nav.main .sub a:hover{background:#f1f1f1}
+nav.main .dd:hover .sub,nav.main .dd:focus-within .sub,nav.main .dd.open .sub{display:flex}
+.sb,.mb{background:none;border:2px solid #fff;color:#fff;border-radius:6px;min-height:44px;min-width:44px;cursor:pointer;font:inherit;font-weight:700}
+.mb{display:none}
+@media (max-width:900px){.mb{display:inline-flex;align-items:center;justify-content:center;padding:0 .8rem}nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:var(--hdr);padding:.5rem 1rem 1rem;margin:0}nav.main.open{display:block}nav.main ul{flex-direction:column;align-items:stretch}nav.main a,nav.main .dt{width:100%;min-height:48px}nav.main .sub{display:flex;position:static;background:#0002;box-shadow:none;padding-left:1rem}nav.main .sub a{color:#fff}nav.main .sub a:hover{background:#0002}.sb{margin-left:auto}.brand b{font-size:1.6rem}}
+#so{position:fixed;inset:0;background:#000d;z-index:70;display:none;align-items:flex-start;justify-content:center;padding:18vh 1rem}
+#so.on{display:flex}
+#so form{display:flex;gap:.5rem;width:min(640px,100%)}
+#so input{flex:1;min-width:0;min-height:56px;padding:0 1rem;font:inherit;border:0;border-radius:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.5rem 1.4rem;background:var(--hdr);color:#fff;font:700 1rem "Source Sans 3",sans-serif;text-decoration:none;border:2px solid var(--hdr);border-radius:6px;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 14px #0004}
+.btn.alt{background:transparent;color:inherit;border-color:currentColor}
+.btn.inv{background:#fff;color:var(--red);border-color:#fff}
+:root[data-contrast="1"] .btn{background:#ffe600;color:#000;border-color:#ffe600}
+.hero{background:linear-gradient(115deg,#0b0b0b 0 62%,var(--hdr) 62% 100%);color:#fff;padding:4rem 0 4.5rem;position:relative;overflow:hidden}
+.hero p.k{margin:0;font-weight:700;letter-spacing:.04em}
+.hero h1{font-size:clamp(3rem,11vw,7rem);margin:.4rem 0 .8rem}
+.hero p.s{font-size:1.3rem;max-width:40ch;margin:0 0 1.6rem}
+.big{display:inline-block;background:#fff;color:#d0021b;font:800 clamp(1.8rem,6vw,2.6rem)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;text-decoration:none;padding:.9rem 2.4rem;border-radius:4px;transition:transform .2s,background .2s,color .2s}
+.big:hover{transform:scale(1.05) rotate(-1deg);background:#000;color:#fff}
+section{padding:3.5rem 0}
+section h2{font-size:clamp(2.2rem,6vw,3.4rem);margin-bottom:.6rem}
+.lead{color:var(--muted);max-width:64ch;margin:0 0 1.5rem}
+.alt-bg{background:var(--soft)}
+.notice{background:var(--soft);border-left:6px solid var(--red);padding:.9rem 1rem;border-radius:4px;max-width:72ch}
+.car{position:relative}
+.track{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.3rem .2rem 1rem;scrollbar-width:thin}
+.art{flex:0 0 min(340px,82%);scroll-snap-align:start;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.art:hover{transform:translateY(-4px);box-shadow:0 10px 24px #0003}
+.art .ph{aspect-ratio:4/3;display:grid;place-items:center;color:#fff;font:800 2.6rem "Barlow Condensed",sans-serif;background:linear-gradient(135deg,#161616,var(--hdr));transition:filter .3s}
+.art:hover .ph{filter:brightness(1.2)}
+.art div.b{padding:1rem 1.1rem 1.2rem}
+.cb{display:flex;gap:.5rem;margin-top:.5rem}
+.cb button{min-height:44px;min-width:44px;border:2px solid var(--ink);background:var(--surface);color:var(--ink);border-radius:50%;font-size:1.2rem;cursor:pointer;transition:background .15s,color .15s}
+.cb button:hover{background:var(--ink);color:var(--bg)}
+.vid{background:var(--dark);color:#fff}
+.vid .g{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+@media (max-width:760px){.vid .g{grid-template-columns:1fr}}
+.poster{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#2b2b2b,var(--hdr));border-radius:8px;display:grid;place-items:center;text-decoration:none;color:#fff;transition:transform .2s}
+.poster:hover{transform:scale(1.02)}
+.poster span{width:76px;height:76px;border-radius:50%;background:#fff;color:#d0021b;display:grid;place-items:center;font-size:2rem;padding-left:6px}
+.join{background:var(--hdr);color:#fff;text-align:center;padding:3rem 0}
+.join h2{font-size:clamp(1.8rem,5vw,2.8rem);max-width:22ch;margin:0 auto 1.2rem}
+:root[data-contrast="1"] .join .btn{background:#ffe600;color:#000}
+.fr{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.fr a,.fr div{position:relative;aspect-ratio:4/5;border-radius:8px;overflow:hidden;color:#fff;text-decoration:none;display:flex;align-items:flex-end;padding:1.1rem;font:800 1.9rem/1 "Barlow Condensed",sans-serif;text-transform:uppercase;transition:transform .25s}
+.fr a:hover,.fr div:hover{transform:scale(1.03)}
+.fr :nth-child(1){background:linear-gradient(160deg,#333,#d0021b)}.fr :nth-child(2){background:linear-gradient(160deg,#111,#555)}.fr :nth-child(3){background:linear-gradient(160deg,#d0021b,#161616)}.fr :nth-child(4){background:linear-gradient(160deg,#555,#161616)}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.tabs button,.filters select{min-height:44px;padding:0 1rem;border:2px solid var(--ink);background:var(--surface);color:var(--ink);border-radius:99px;font:inherit;cursor:pointer;transition:background .15s,color .15s}
+.tabs button:hover{background:var(--soft)}
+.tabs button[aria-pressed="true"]{background:var(--hdr);color:#fff;border-color:var(--hdr)}
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.filters label{display:flex;flex-direction:column;font-size:.9rem;font-weight:600;gap:.2rem}
+.filters select{border-radius:6px}
+.sf{display:flex;gap:.5rem;max-width:560px;margin-bottom:1rem}
+.sf input{flex:1;min-width:0;min-height:52px;padding:0 1rem;font:inherit;border:2px solid var(--ink);border-radius:6px;background:var(--surface);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.25rem}
+.card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--hdr);border-radius:10px;padding:1.25rem;display:flex;flex-direction:column;gap:.7rem;transition:transform .2s,box-shadow .2s;animation:pop .35s ease backwards}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px #0003}
+.card p{margin:0}
+.meta{font-size:.95rem;color:var(--muted)}
+.tag{display:inline-block;font-size:.82rem;font-weight:700;padding:.1rem .55rem;border:2px solid var(--ink);border-radius:4px;margin-right:.3rem}
+.tag.open{background:var(--hdr);color:#fff;border-color:var(--hdr)}
+.count{font-weight:600;margin:.2rem 0 1rem}
+.more summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;color:var(--red)}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto;align-items:center}
+.row .btn{flex:1 1 auto;min-height:44px}
+.save{min-height:44px;padding:0 1rem;border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;font:inherit;font-weight:600;cursor:pointer;transition:background .15s,transform .1s}
+.save:hover{background:var(--soft)}.save:active{transform:scale(.96)}
+.save[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.events{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.events li{display:grid;grid-template-columns:78px 1fr;gap:1rem;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.9rem;animation:pop .35s ease backwards}
+.events .save{margin-top:.6rem}
+.date{background:var(--hdr);color:#fff;text-align:center;border-radius:4px;padding:.4rem;font:800 1rem/1 "Barlow Condensed",sans-serif;text-transform:uppercase;align-self:start}
+.date b{display:block;font-size:2.1rem}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}}
+.empty{padding:1.2rem;border:2px dashed var(--line);border-radius:6px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:.2rem 1rem;margin-bottom:.5rem}
+.faq summary{min-height:44px;display:flex;align-items:center;font-weight:700;cursor:pointer}
+form.f{display:grid;gap:1rem;max-width:560px}
+form.f label{font-weight:600;display:flex;flex-direction:column;gap:.3rem}
+form.f input,form.f select,form.f textarea{min-height:48px;padding:.5rem .8rem;font:inherit;border:2px solid var(--ink);border-radius:6px;background:var(--surface);color:var(--ink)}
+.err{color:var(--red);font-weight:700;min-height:1.2em}
+.ok{background:var(--soft);padding:1rem;border-left:6px solid var(--red);border-radius:4px}
+.soc{display:flex;gap:.7rem;flex-wrap:wrap}
+footer{background:var(--hdr);color:#fff;padding:2.5rem 0 calc(2.5rem + env(safe-area-inset-bottom,0px));font-size:1rem}
+:root[data-contrast="1"] footer{border-top:3px solid #fff}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.5rem}
+footer h2{font-size:1.5rem;margin-bottom:.5rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{padding:.2rem 0}
+footer .cta{font:800 1.6rem/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+#toast{position:fixed;left:50%;bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:.8rem 1.2rem;border-radius:8px;opacity:0;pointer-events:none;transition:.25s;z-index:90;max-width:90vw}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+
+<div class="tools"><div class="wrap">
+<span>Página da UJS Mogi. Não é um site oficial de governo.</span>
+<span><button id="fm" aria-label="Diminuir fonte">A−</button> <button id="fp" aria-label="Aumentar fonte">A+</button> <button id="hc" aria-pressed="false">Alto contraste</button></span>
+</div></div>
+
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#inicio"><i aria-hidden="true">★</i><span><b>UJS</b><small>Mogi das Cruzes</small></span></a>
+<nav class="main" id="nav" aria-label="Principal"><ul>
+<li class="dd"><a href="#ujs">Sobre a UJS</a>
+<ul class="sub"><li><a href="https://ujs.org.br/manifesto/" rel="noopener">Manifesto</a></li><li><a href="https://ujs.org.br/sobre-a-ujs/estatuto/" rel="noopener">Estatuto</a></li><li><a href="https://ujs.org.br/sobre-a-ujs/nossa-historia/" rel="noopener">Nossa história</a></li></ul></li>
+<li><a href="#filie-se">Filie-se</a></li>
+<li><a href="#informacoes">Informações</a></li>
+<li><a href="#cursos">Cursos</a></li>
+<li><a href="#agenda">Agenda</a></li>
+<li><a href="#vozes">Artigos</a></li>
+<li><a href="#contato">Fale conosco</a></li>
+</ul></nav>
+<button class="sb" id="sb" aria-label="Abrir pesquisa"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button>
+<button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+
+<div id="so" role="dialog" aria-label="Pesquisa"><form id="sf2"><label for="q2" style="position:absolute;left:-999px">Procurar por:</label><input id="q2" type="search" placeholder="Procurar por: passe livre, curso, saúde…"><button class="btn" type="submit">Procurar</button><button class="btn alt" type="button" id="sx" style="color:#fff">Fechar</button></form></div>
+
+<main id="main">
+<div class="hero" id="inicio"><div class="wrap">
+<p class="k">União da Juventude Socialista</p>
+<h1>UJS Mogi<br>das Cruzes</h1>
+<p class="s">Juventude informada transforma Mogi.</p>
+<a class="big" href="#filie-se">Filie-se</a>
+</div></div>
+
+<section id="vozes"><div class="wrap">
+<h2>Vozes jovens: o que está rolando na política?</h2>
+<p class="lead">Artigos e explicações da UJS Mogi, sempre com autoria, fonte e data.</p>
+<div class="car"><div class="track" id="trk" tabindex="0" aria-label="Artigos">
+<article class="art"><div class="ph" aria-hidden="true">Mogi</div><div class="b"><span class="tag">Exemplo</span><h3>Como funciona o passe livre estudantil na cidade</h3><p class="meta">Título de exemplo. Publique aqui o primeiro artigo.</p></div></article>
+<article class="art"><div class="ph" aria-hidden="true">Câmara</div><div class="b"><span class="tag">Exemplo</span><h3>O que a Câmara vota e como a juventude participa</h3><p class="meta">Título de exemplo. Inclua autor, fonte e data.</p></div></article>
+<article class="art"><div class="ph" aria-hidden="true">Direitos</div><div class="b"><span class="tag">Exemplo</span><h3>Seus direitos no primeiro emprego</h3><p class="meta">Título de exemplo. Explique em frases curtas.</p></div></article>
+</div>
+<div class="cb"><button id="pv" aria-label="Artigo anterior">‹</button><button id="nx" aria-label="Próximo artigo">›</button></div></div>
+</div></section>
+
+<section class="vid" id="historia"><div class="wrap g">
+<div><h2>Quer saber mais? Assista um pouco da nossa história!</h2><p style="margin-top:1rem">Gostou? Venha fazer parte da maior organização política de juventude da América Latina.</p></div>
+<a class="poster" href="https://www.youtube.com/watch?v=S_k2loo5n-8" rel="noopener" target="_blank" aria-label="Assistir o vídeo da história da UJS no YouTube"><span aria-hidden="true">▶</span></a>
+</div></section>
+<div class="join"><div class="wrap"><h2>Venha fazer parte da UJS em Mogi</h2><a class="btn inv" href="#filie-se">Filie-se aqui</a></div></div>
+
+<section id="ujs"><div class="wrap">
+<h2>Tem UJS em Mogi das Cruzes</h2>
+<p class="lead">A UJS é uma organização juvenil, política e socialista. Defende os direitos da juventude: educação, trabalho, saúde, cultura, esporte, lazer, liberdade, democracia e meio ambiente.</p>
+<p class="notice"><strong>Atenção:</strong> este portal é da UJS de Mogi das Cruzes. Não é um site da Prefeitura, do Estado ou do Governo Federal. Toda informação pública traz a fonte, a data de conferência e o link do órgão responsável.</p>
+<div class="grid" style="margin-top:1.5rem">
+<div class="card"><h3>Coordenação municipal</h3><p class="meta">Nomes e contatos a preencher pela coordenação.</p></div>
+<div class="card"><h3>Núcleos em Mogi</h3><p class="meta">Escolas, universidades e bairros onde a UJS atua. A preencher.</p></div>
+<div class="card"><h3>Manifesto e estatuto</h3><p>Conheça os princípios e as regras da entidade.</p><div class="row"><a class="btn alt" href="https://ujs.org.br/manifesto/" rel="noopener">Manifesto</a><a class="btn alt" href="https://ujs.org.br/sobre-a-ujs/estatuto/" rel="noopener">Estatuto</a></div></div>
+</div>
+</div></section>
+
+<section class="alt-bg" id="frentes"><div class="wrap">
+<h2>Nossas frentes de atuação</h2>
+<p class="lead">Frentes da UJS. Confirme com a coordenação quais atuam em Mogi.</p>
+<div class="fr"><a href="https://ujs.org.br/frente-antiracista/" rel="noopener">Antirracista</a><a href="https://ujs.org.br/frente-hacker/" rel="noopener">Hacker</a><div>Bateria Ritmo da Luta</div><div>Territorial</div></div>
+</div></section>
+
+<section id="informacoes"><div class="wrap">
+<h2>Informações de Mogi das Cruzes</h2>
+<p class="lead">Digite e a lista muda na hora. Cada card leva à fonte oficial.</p>
+<form class="sf" role="search" onsubmit="return false"><label for="q" style="position:absolute;left:-999px">O que você precisa encontrar?</label><input id="q" type="search" placeholder="O que você precisa encontrar?" list="sug" autocomplete="off"><datalist id="sug"><option value="passe livre"><option value="audiência pública"><option value="saúde mental"><option value="emprego"><option value="matrícula"></datalist></form>
+<div class="tabs" id="tabs" role="group" aria-label="Assunto"></div>
+<p class="count" id="icount" aria-live="polite"></p>
+<div class="grid" id="info"></div>
+<p class="meta" style="margin-top:1rem">Resumos de exemplo. Confira cada um na fonte oficial e registre a data da verificação.</p>
+</div></section>
+
+<section class="alt-bg" id="cursos"><div class="wrap">
+<h2>Cursos de capacitação</h2>
+<p class="lead">Formação política, comunicação, liderança e mais, em Mogi e on-line.</p>
+<div class="filters">
+<label>Tema<select id="ct"><option value="">Todos</option><option>Formação política</option><option>Comunicação</option><option>Liderança</option><option>Mercado de trabalho</option></select></label>
+<label>Formato<select id="cf"><option value="">Todos</option><option>On-line</option><option>Presencial</option></select></label>
+<label>Situação<select id="cs"><option value="">Todas</option><option>Inscrições abertas</option><option>Em breve</option></select></label>
+</div>
+<div class="grid" id="courses" aria-live="polite"></div>
+</div></section>
+
+<section id="agenda"><div class="wrap">
+<h2>Agenda em Mogi das Cruzes</h2>
+<p class="lead">Eventos da UJS e datas públicas da cidade, sempre com a origem de cada item.</p>
+<div class="filters">
+<label>Tipo<select id="et"><option value="">Todos</option><option>UJS</option><option>Audiência</option><option>Curso</option><option>Conferência</option></select></label>
+<label>Participação<select id="ep"><option value="">Todas</option><option>Presencial</option><option>On-line</option></select></label>
+</div>
+<ul class="events" id="events" aria-live="polite"></ul>
+<p class="meta" style="margin-top:1rem">Datas de exemplo. Troque pelas reais e confirme nos sites da Câmara e da Prefeitura.</p>
+</div></section>
+
+<section class="alt-bg" id="filie-se"><div class="wrap">
+<h2>Filie-se</h2>
+<p class="lead">Quer entrar, ser voluntário ou enviar uma proposta? Conte para a gente. Pedimos só o necessário.</p>
+<form class="f" id="pf" novalidate>
+<label>Nome completo<input id="n" autocomplete="name" required></label>
+<label>E-mail<input id="e" type="email" autocomplete="email" required></label>
+<label>Quero<select id="w"><option>Me filiar à UJS</option><option>Ser voluntário(a)</option><option>Enviar uma proposta</option><option>Falar com a coordenação</option></select></label>
+<label>Mensagem (opcional)<textarea id="m" rows="3"></textarea></label>
+<label style="flex-direction:row;gap:.6rem;align-items:flex-start"><input id="c" type="checkbox" style="min-height:24px;min-width:24px;margin-top:.2rem"><span>Concordo que a UJS Mogi use meus dados só para responder a este contato, conforme a LGPD (Lei Geral de Proteção de Dados).</span></label>
+<div class="err" id="er" role="alert"></div>
+<button class="btn" type="submit">Enviar</button>
+<div id="okm"></div>
+</form>
+</div></section>
+
+<section id="contato"><div class="wrap">
+<h2>Acompanhe nossas redes</h2>
+<p class="lead">Os perfis de Mogi só serão publicados depois de confirmados pela coordenação.</p>
+<div class="soc">
+<a class="btn alt" href="https://www.youtube.com/watch?v=S_k2loo5n-8" rel="noopener" target="_blank">YouTube da UJS</a>
+<a class="btn alt" href="https://ujs.org.br/" rel="noopener">UJS Nacional</a>
+<span class="btn alt" aria-disabled="true">Instagram de Mogi: a confirmar</span>
+<span class="btn alt" aria-disabled="true">WhatsApp: a confirmar</span>
+</div>
+<div class="faq" style="margin-top:1.5rem">
+<details><summary>Participar custa algo?</summary><p>Informação a confirmar com a coordenação municipal.</p></details>
+<details><summary>Como meus dados são usados?</summary><p>Só para responder ao seu contato. Você pode pedir a exclusão a qualquer momento.</p></details>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="cols">
+<div><h2>Site</h2><ul><li><a href="#ujs">Sobre a UJS</a></li><li><a href="#filie-se">Filie-se</a></li><li><a href="#informacoes">Informações</a></li><li><a href="#cursos">Cursos</a></li><li><a href="#agenda">Agenda</a></li><li><a href="#contato">Fale conosco</a></li></ul></div>
+<div><h2>Fontes oficiais</h2><ul><li><a href="https://www.mogidascruzes.sp.gov.br/" rel="noopener">Prefeitura de Mogi das Cruzes</a></li><li><a href="https://www.cmmc.com.br/" rel="noopener">Câmara Municipal</a></li><li><a href="https://ujs.org.br/" rel="noopener">UJS Nacional</a></li></ul></div>
+<div><h2>Institucional</h2><ul><li>Política de privacidade</li><li>Termos de uso</li><li>Política editorial</li><li>Declaração de acessibilidade</li></ul></div>
+<div class="cta">Nas redes e nas ruas na luta pelo Brasil dos nossos sonhos!<br><a href="#filie-se" style="text-decoration:underline">Filie-se aqui</a></div>
+</div>
+<p style="margin-top:1.5rem">Opinião da UJS é sempre identificada como tal e não se confunde com informação oficial de órgão público.</p>
+</div></footer>
+
+<script>
+var INFO=[
+{t:"Passe livre estudantil",s:"Como funciona o benefício de transporte para estudantes e onde pedir.",c:"Transporte",o:"Prefeitura de Mogi das Cruzes",u:"https://www.mogidascruzes.sp.gov.br/"},
+{t:"Audiências públicas na Câmara",s:"Saiba quando a Câmara abre debates e como participar.",c:"Participação",o:"Câmara Municipal",u:"https://www.cmmc.com.br/"},
+{t:"Conselhos municipais",s:"Quais conselhos existem e como a juventude pode acompanhar.",c:"Participação",o:"Prefeitura de Mogi das Cruzes",u:"https://www.mogidascruzes.sp.gov.br/"},
+{t:"Atendimento em saúde mental",s:"Onde buscar acolhimento psicológico na rede pública.",c:"Saúde",o:"Secretaria de Saúde",u:"https://www.mogidascruzes.sp.gov.br/"},
+{t:"Matrícula na rede municipal",s:"Prazos e documentos para matricular na escola pública.",c:"Educação",o:"Secretaria de Educação",u:"https://www.mogidascruzes.sp.gov.br/"},
+{t:"Emprego, estágio e qualificação",s:"Vagas e cursos oferecidos na cidade para jovens.",c:"Trabalho",o:"Prefeitura de Mogi das Cruzes",u:"https://www.mogidascruzes.sp.gov.br/"}];
+var COURSES=[
+{t:"Introdução à formação política",th:"Formação política",f:"On-line",st:"Inscrições abertas",h:"12 h",r:"Nenhum",cert:"Com certificado"},
+{t:"Comunicação e redes sociais",th:"Comunicação",f:"On-line",st:"Inscrições abertas",h:"8 h",r:"Ter celular",cert:"Com certificado"},
+{t:"Liderança comunitária",th:"Liderança",f:"Presencial",st:"Em breve",h:"16 h",r:"Maior de 16 anos",cert:"Com certificado"},
+{t:"Direitos no mercado de trabalho",th:"Mercado de trabalho",f:"Presencial",st:"Inscrições abertas",h:"6 h",r:"Nenhum",cert:"Sem certificado"}];
+var EV=[
+{d:"20",m:"Fev",t:"Reunião aberta da UJS Mogi",ty:"UJS",p:"Presencial",o:"UJS Mogi",lo:"Local a confirmar",src:"UJS Mogi"},
+{d:"05",m:"Mar",t:"Audiência pública sobre juventude",ty:"Audiência",p:"Presencial",o:"Câmara Municipal",lo:"Câmara de Mogi das Cruzes",src:"Câmara Municipal"},
+{d:"12",m:"Mar",t:"Aula aberta: formação política",ty:"Curso",p:"On-line",o:"UJS Mogi",lo:"Link enviado na inscrição",src:"UJS Mogi"},
+{d:"28",m:"Mar",t:"Conferência municipal da juventude",ty:"Conferência",p:"Presencial",o:"A confirmar",lo:"Mogi das Cruzes",src:"A confirmar"}];
+var $=function(s){return document.querySelector(s)},root=document.documentElement;
+var cat="",qs="",SV={};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+function sbtn(t,off,on){var p=!!SV[t];return '<button class="save" aria-pressed="'+p+'" data-t="'+esc(t)+'" data-off="'+off+'" data-on="'+on+'">'+(p?on:off)+'</button>'}
+var CATS=["Todos","Transporte","Participação","Saúde","Educação","Trabalho"];
+$("#tabs").innerHTML=CATS.map(function(c,i){return '<button aria-pressed="'+(i===0)+'" data-c="'+(i?c:"")+'">'+c+'</button>'}).join("");
+function renderInfo(){
+var w=norm(qs).split(/\s+/).filter(Boolean);
+var r=INFO.filter(function(i){var h=norm([i.t,i.s,i.c,i.o].join(" "));return(!cat||i.c===cat)&&w.every(function(x){return h.indexOf(x)>-1})});
+$("#icount").textContent=r.length+(r.length===1?" informação encontrada":" informações encontradas");
+$("#info").innerHTML=r.length?r.map(function(i){return '<article class="card"><div><span class="tag">'+esc(i.c)+'</span></div><h3>'+esc(i.t)+'</h3><p>'+esc(i.s)+'</p><details class="more"><summary>Ver detalhes</summary><p class="meta">Órgão: '+esc(i.o)+'<br>Última conferência: a registrar</p></details><div class="row"><a class="btn" href="'+esc(i.u)+'" rel="noopener">Abrir fonte oficial</a>'+sbtn(i.t,"☆ Salvar","★ Salvo")+'</div></article>'}).join(""):'<div class="empty">Nada encontrado. Tente outra palavra ou escolha “Todos”.</div>';
+}
+function setCat(c){cat=c;document.querySelectorAll("#tabs button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.c===c)});renderInfo()}
+$("#tabs").onclick=function(e){var b=e.target.closest("button");if(b)setCat(b.dataset.c)};
+$("#q").oninput=function(){qs=this.value;renderInfo()};
+function renderCourses(){
+var a=$("#ct").value,b=$("#cf").value,c=$("#cs").value;
+var r=COURSES.filter(function(x){return(!a||x.th===a)&&(!b||x.f===b)&&(!c||x.st===c)});
+$("#courses").innerHTML=r.length?r.map(function(x){return '<article class="card"><div><span class="tag'+(x.st==="Inscrições abertas"?" open":"")+'">'+esc(x.st)+'</span><span class="tag">Gratuito</span></div><h3>'+esc(x.t)+'</h3><p class="meta">'+esc(x.th)+' · '+esc(x.f)+' · '+esc(x.h)+'<br>Requisito: '+esc(x.r)+'<br>'+esc(x.cert)+'<br>Responsável: UJS Mogi</p><div class="row"><a class="btn" href="#filie-se">Quero me inscrever</a></div></article>'}).join(""):'<div class="empty">Nenhum curso com esses filtros. Limpe um filtro para ver mais.</div>';
+}
+["#ct","#cf","#cs"].forEach(function(s){$(s).onchange=renderCourses});
+function renderEv(){
+var b=$("#et").value,c=$("#ep").value;
+var r=EV.filter(function(x){return(!b||x.ty===b)&&(!c||x.p===c)});
+$("#events").innerHTML=r.length?r.map(function(x){return '<li><div class="date" aria-hidden="true"><b>'+x.d+'</b>'+x.m+'</div><div><h3>'+esc(x.t)+'</h3><p class="meta"><span class="tag">'+esc(x.ty)+'</span>'+esc(x.p)+' · '+esc(x.lo)+'<br>Organizador: '+esc(x.o)+' · Fonte: '+esc(x.src)+'</p>'+sbtn(x.t,"🔔 Lembrar","✓ Lembrete ativo")+'</div></li>'}).join(""):'<li class="empty">Nenhum evento com esses filtros.</li>';
+}
+["#et","#ep"].forEach(function(s){$(s).onchange=renderEv});
+function toast(m){var t=$("#toast");if(!t){t=document.createElement("div");t.id="toast";t.setAttribute("role","status");document.body.appendChild(t)}t.textContent=m;requestAnimationFrame(function(){t.classList.add("on")});clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove("on")},2200)}
+document.addEventListener("click",function(e){var b=e.target.closest(".save");if(!b)return;var t=b.dataset.t;SV[t]=!SV[t];b.setAttribute("aria-pressed",!!SV[t]);b.textContent=SV[t]?b.dataset.on:b.dataset.off;toast((SV[t]?"Salvo: ":"Removido: ")+t)});
+$("#pf").onsubmit=function(e){e.preventDefault();var er=$("#er");er.textContent="";$("#okm").innerHTML="";
+if(!$("#n").value.trim()){er.textContent="Escreva seu nome completo.";$("#n").focus();return}
+if(!/^\S+@\S+\.\S+$/.test($("#e").value)){er.textContent="Escreva um e-mail válido, como nome@exemplo.com.";$("#e").focus();return}
+if(!$("#c").checked){er.textContent="Marque a caixa de concordância para enviar.";$("#c").focus();return}
+$("#okm").innerHTML='<p class="ok" role="status">Obrigado, '+esc($("#n").value.trim().split(" ")[0])+'! Esta é uma demonstração: ligue o formulário a um serviço de e-mail para receber os contatos.</p>';this.reset()};
+var fs=100;function size(d){fs=Math.min(150,Math.max(85,fs+d));root.style.setProperty("--fs",fs+"%")}
+$("#fp").onclick=function(){size(10)};$("#fm").onclick=function(){size(-10)};
+$("#hc").onclick=function(){var on=root.dataset.contrast!=="1";if(on)root.dataset.contrast="1";else delete root.dataset.contrast;this.setAttribute("aria-pressed",on)};
+$("#mb").onclick=function(){var o=$("#nav").classList.toggle("open");this.setAttribute("aria-expanded",o)};
+document.querySelectorAll("#nav a").forEach(function(a){a.addEventListener("click",function(){$("#nav").classList.remove("open");$("#mb").setAttribute("aria-expanded","false")})});
+function so(on){$("#so").classList.toggle("on",on);if(on)$("#q2").focus()}
+$("#sb").onclick=function(){so(true)};$("#sx").onclick=function(){so(false)};
+document.addEventListener("keydown",function(e){if(e.key==="Escape")so(false)});
+$("#sf2").onsubmit=function(e){e.preventDefault();qs=$("#q2").value;$("#q").value=qs;setCat("");so(false);location.hash="informacoes"};
+$("#pv").onclick=function(){$("#trk").scrollBy({left:-360,behavior:"smooth"})};
+$("#nx").onclick=function(){$("#trk").scrollBy({left:360,behavior:"smooth"})};
+window.addEventListener("scroll",function(){$("header.top").classList.toggle("sc",scrollY>10)},{passive:true});
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){document.querySelectorAll("#nav a[href^='#']").forEach(function(a){a.removeAttribute("aria-current")});var a=document.querySelector('#nav a[href="#'+e.target.id+'"]');if(a)a.setAttribute("aria-current","true")}})},{rootMargin:"-40% 0px -55% 0px"});["ujs","filie-se","informacoes","cursos","agenda","vozes","contato"].forEach(function(i){io.observe(document.getElementById(i))})}
+renderInfo();renderCourses();renderEv();
+</script>
+</body>
+</html>
